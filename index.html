@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Подборка олимпиад для старшеклассников: предметы, классы, сроки и ссылки на организаторов.">
+  <title>Олимпиадник — найди свою олимпиаду</title>
+  <style>
+    :root { color-scheme: light; --ink:#16251f; --muted:#68766f; --paper:#f5f7f2; --green:#225e45; --lime:#d6f36a; --line:#dfe6dc; --white:#fff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:var(--paper); }
+    a { color:inherit; }
+    .wrap { max-width:1120px; margin:0 auto; padding:0 26px; }
+    header { padding:20px 0; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-size:18px; font-weight:800; letter-spacing:-.04em; }
+    .mark { display:grid; place-items:center; width:34px; height:34px; border-radius:11px; background:var(--green); color:white; font-size:18px; }
+    .nav a:last-child { text-decoration:none; font-weight:650; font-size:14px; }
+    .hero { padding:54px 0 38px; display:grid; grid-template-columns:1.2fr .8fr; gap:30px; align-items:center; }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; color:var(--green); font-size:13px; font-weight:750; letter-spacing:.07em; text-transform:uppercase; }
+    .eyebrow:before { content:""; width:8px; height:8px; background:#9cc92f; border-radius:50%; }
+    h1 { font-size:clamp(42px,6.4vw,72px); letter-spacing:-.065em; line-height:.98; margin:17px 0; max-width:690px; }
+    .hero p { max-width:540px; font-size:17px; line-height:1.6; color:var(--muted); margin:0; }
+    .hero-card { background:var(--green); color:white; border-radius:22px; padding:25px; min-height:220px; display:flex; flex-direction:column; justify-content:space-between; position:relative; overflow:hidden; }
+    .hero-card:after { content:"✳"; position:absolute; right:15px; bottom:-72px; font-size:210px; color:var(--lime); opacity:.95; transform:rotate(-13deg); }
+    .hero-card small { color:#d6e5d9; font-weight:650; }
+    .hero-card strong { position:relative; z-index:1; max-width:250px; font-size:27px; line-height:1.15; letter-spacing:-.04em; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:20px; margin:24px 0 18px; }
+    h2 { font-size:30px; letter-spacing:-.05em; margin:0; }
+    .count { color:var(--muted); font-size:14px; }
+    .filters { display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:10px; margin-bottom:20px; }
+    input, select { font:inherit; border:1px solid var(--line); border-radius:12px; background:white; color:var(--ink); padding:13px 14px; min-width:0; outline:none; }
+    input:focus, select:focus { border-color:var(--green); box-shadow:0 0 0 3px #225e451a; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; padding-bottom:66px; }
+    .card { background:var(--white); border:1px solid var(--line); border-radius:17px; padding:19px; display:flex; flex-direction:column; min-height:232px; }
+    .topline { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+    .subject { font-size:12px; font-weight:750; color:var(--green); background:#edf5e9; border-radius:999px; padding:6px 10px; }
+    .grades { color:var(--muted); font-size:12px; }
+    .card h3 { font-size:20px; letter-spacing:-.035em; margin:19px 0 8px; }
+    .card p { margin:0; font-size:14px; line-height:1.5; color:var(--muted); }
+    .card-foot { margin-top:auto; padding-top:18px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+    .deadline { font-size:12px; color:var(--muted); }
+    .link { color:var(--green); font-size:13px; font-weight:750; text-decoration:none; }
+    .link:hover { text-decoration:underline; }
+    .empty { grid-column:1/-1; text-align:center; color:var(--muted); padding:40px; border:1px dashed var(--line); border-radius:16px; }
+    .add-panel { margin:0 0 16px; }
+    .add-panel summary { display:inline-block; cursor:pointer; background:var(--green); color:#fff; font-weight:700; padding:12px 16px; border-radius:11px; }
+    .add-form { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:12px; padding:16px; border:1px solid var(--line); background:#fff; border-radius:15px; }
+    .add-form button { border:0; border-radius:11px; background:var(--lime); font:inherit; font-weight:750; cursor:pointer; }
+    footer { border-top:1px solid var(--line); padding:22px 0 30px; color:var(--muted); font-size:13px; }
+    @media (max-width:760px) { .hero { grid-template-columns:1fr; padding-top:35px; } .hero-card { min-height:165px; } .filters { grid-template-columns:1fr 1fr; } .filters input { grid-column:1/-1; } .grid { grid-template-columns:1fr 1fr; } }
+    @media (max-width:620px) { .add-form { grid-template-columns:1fr; } }
+    @media (max-width:520px) { .wrap { padding:0 17px; } .grid { grid-template-columns:1fr; } .section-head { align-items:start; flex-direction:column; } .filters { grid-template-columns:1fr; } .filters input { grid-column:auto; } h1 { font-size:46px; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="brand" href="#top"><span class="mark">✳</span> олимпиадник</a>
+      <a href="#catalog">Каталог олимпиад ↓</a>
+    </nav>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Для 9–11 классов</span>
+        <h1>Найди свою следующую олимпиаду.</h1>
+        <p>Собираем олимпиады в одном месте, чтобы проще было выбрать предмет, найти условия и не пропустить регистрацию.</p>
+      </div>
+      <aside class="hero-card"><small>Твой следующий шаг</small><strong>Выбери предмет и посмотри, что подходит.</strong></aside>
+    </section>
+    <section id="catalog" aria-labelledby="catalog-title">
+      <div class="section-head"><h2 id="catalog-title">Каталог</h2><span class="count" id="count"></span></div>
+      <details class="add-panel"><summary>＋ Добавить олимпиаду</summary>
+        <form class="add-form" id="add-form">
+          <input name="title" placeholder="Название" required>
+          <input name="subject" placeholder="Предмет" required>
+          <input name="grades" placeholder="Классы, например 9,10,11" required>
+          <input name="organizer" placeholder="Организатор">
+          <input name="deadline" placeholder="Срок регистрации">
+          <input name="url" type="url" placeholder="Ссылка на официальный сайт">
+          <input name="description" placeholder="Короткое описание">
+          <button type="submit">Сохранить карточку</button>
+        </form>
+      </details>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Поиск по названию или организатору…" aria-label="Поиск">
+        <select id="subject" aria-label="Предмет"><option value="">Все предметы</option></select>
+        <select id="grade" aria-label="Класс"><option value="">Любой класс</option><option>9</option><option>10</option><option>11</option></select>
+      </div>
+      <div class="grid" id="cards"></div>
+    </section>
+  </main>
+  <footer><div class="wrap">Перед участием проверяйте сроки и условия на официальном сайте организатора.</div></footer>
+  <script>
+    // Примеры карточек для макета. Замените их на проверенные олимпиады и официальные ссылки.
+    const examples = [
+      { title: "Олимпиада по математике", subject: "Математика", grades: [9,10,11], organizer: "Добавьте организатора", deadline: "Уточните срок регистрации", url: "", description: "Добавьте краткое описание и ссылку на официальные условия." },
+      { title: "Олимпиада по информатике", subject: "Информатика", grades: [9,10,11], organizer: "Добавьте организатора", deadline: "Уточните срок регистрации", url: "", description: "Добавьте краткое описание и ссылку на официальные условия." },
+      { title: "Олимпиада по физике", subject: "Физика", grades: [9,10,11], organizer: "Добавьте организатора", deadline: "Уточните срок регистрации", url: "", description: "Добавьте краткое описание и ссылку на официальные условия." },
+      { title: "Олимпиада по биологии", subject: "Биология", grades: [9,10,11], organizer: "Добавьте организатора", deadline: "Уточните срок регистрации", url: "", description: "Добавьте краткое описание и ссылку на официальные условия." },
+      { title: "Олимпиада по истории", subject: "История", grades: [9,10,11], organizer: "Добавьте организатора", deadline: "Уточните срок регистрации", url: "", description: "Добавьте краткое описание и ссылку на официальные условия." },
+      { title: "Олимпиада по химии", subject: "Химия", grades: [9,10,11], organizer: "Добавьте организатора", deadline: "Уточните срок регистрации", url: "", description: "Добавьте краткое описание и ссылку на официальные условия." }
+    ];
+    let olympiads = [...examples, ...JSON.parse(localStorage.getItem('olympiads-added') || '[]')];
+    const $ = (s) => document.querySelector(s);
+    const escapeHTML = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+    const subjectSelect = $('#subject');
+    function updateSubjects() {
+      const current = subjectSelect.value;
+      subjectSelect.innerHTML = '<option value="">Все предметы</option>';
+      [...new Set(olympiads.map(x => x.subject))].sort().forEach(s => subjectSelect.add(new Option(s, s)));
+      subjectSelect.value = current;
+    }
+    updateSubjects();
+    function render() {
+      const q = $('#search').value.trim().toLowerCase(), subject = subjectSelect.value, grade = $('#grade').value;
+      const filtered = olympiads.filter(o => (!subject || o.subject === subject) && (!grade || o.grades.includes(Number(grade))) && (!q || `${o.title} ${o.organizer} ${o.subject}`.toLowerCase().includes(q)));
+      $('#count').textContent = `${filtered.length} ${filtered.length === 1 ? 'олимпиада' : 'олимпиад'}`;
+      $('#cards').innerHTML = filtered.length ? filtered.map(o => `<article class="card"><div class="topline"><span class="subject">${escapeHTML(o.subject)}</span><span class="grades">${o.grades.map(g => `${g} класс`).join(' · ')}</span></div><h3>${escapeHTML(o.title)}</h3><p>${escapeHTML(o.description)}</p><div class="card-foot"><span class="deadline">${escapeHTML(o.deadline)}</span>${/^https?:\/\//i.test(o.url) ? `<a class="link" href="${escapeHTML(o.url)}" target="_blank" rel="noopener">Условия ↗</a>` : `<span class="link" title="Добавьте ссылку организатора">Ссылка скоро</span>`}</div></article>`).join('') : '<div class="empty">Ничего не найдено. Попробуйте изменить поиск или фильтры.</div>';
+    }
+    $('#search').addEventListener('input', render); subjectSelect.addEventListener('change', render); $('#grade').addEventListener('change', render); render();
+    $('#add-form').addEventListener('submit', event => {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      const added = JSON.parse(localStorage.getItem('olympiads-added') || '[]');
+      added.push({ title:data.get('title').trim(), subject:data.get('subject').trim(), grades:data.get('grades').split(',').map(x => Number(x.trim())).filter(x => [9,10,11].includes(x)), organizer:data.get('organizer').trim() || 'Организатор не указан', deadline:data.get('deadline').trim() || 'Срок уточняется', url:data.get('url').trim(), description:data.get('description').trim() || 'Подробности — на сайте организатора.' });
+      localStorage.setItem('olympiads-added', JSON.stringify(added));
+      olympiads = [...examples, ...added]; updateSubjects(); render(); event.currentTarget.reset();
+    });
+  </script>
+</body>
+</html>
